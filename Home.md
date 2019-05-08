@@ -33,9 +33,9 @@ Navrhli sme detegovanie týchto charakteristík/doplnkov:
 
 Návod na inštáláciu [tu](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md).<br/>
 ## Download
-Stiahnuť program môžete [tu](https://github.com/permmo/Generate-images/zipball/master):<br/>
+Stiahnuť program môžete [tu](https://github.com/permmo/Detecting-significant-facial-features-or-supplements/archive/master.zip):<br/>alebo si ho môžeme naklonovať z github-u:
 ```
-git clone https://github.com/permmo/Generate-images.git
+git clone https://github.com/permmo/Detecting-significant-facial-features-or-supplements.git
 ```
 ## Príklady použitia
 Program sa spúšta cez príkazoví riadok.
