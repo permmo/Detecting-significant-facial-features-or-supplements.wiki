@@ -1,9 +1,9 @@
-# 1 Používateľská príručka
+# 1   Používateľská príručka
 Používateľská príručka pre diplomový projekt detegovanie významných tvárových charakteristík/doplnkov.
 
-## 1.1 O čom je téma?
+## 1.1   O čom je téma?
 Téma sa zoberá detegovanie významných tvárových charakteristík/doplnkov na tvári. Detegovanie týchto charakteristík/doplnkov, môže pomôcť napríklad k lepšej presnosti identifíkácie.
-## 1.2 Naimplementované riešenia
+## 1.2   Naimplementované riešenia
 Navrhli sme detegovanie týchto charakteristík/doplnkov:
 1. Plešina
 1. Fúzy
