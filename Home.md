@@ -28,11 +28,10 @@ Navrhli sme detegovanie týchto charakteristík/doplnkov:
 
 
 ## Prerekvizity
-**OpenCv 3.1.0** <br/>
-**Python 2.7**
+**Tensorflow Object Detection API** <br/>
+**Python 3.2**
 
-Návod pre Windows [tu](https://www.youtube.com/watch?v=3xAslL8htuQ).<br/>
-Návod pre Mac OS [tu](http://seeb0h.github.io/howto/howto-install-homebrew-python-opencv-osx-el-capitan/).
+Návod na inštáláciu [tu](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md).<br/>
 ## Download
 Stiahnuť program môžete [tu](https://github.com/permmo/Generate-images/zipball/master):<br/>
 ```
